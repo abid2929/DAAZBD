@@ -213,3 +213,61 @@ body.dz .pi-cat span{color:var(--nv)!important}
 body.dz .pi-save{background:#fdecea!important;color:var(--rd)!important}
 body.dz .gal-off{background:var(--rd)!important;color:#fff!important;border-radius:999px!important}
 body.dz .pi-pr b{color:var(--ink)}
+/* v1.0.1: wider page on PC (owner: too much empty space on both sides) */
+:root{--wrap:1720px}
+@media(min-width:1001px){body.dz .wrap{padding:0 clamp(24px,2.6vw,48px)!important}}
+.dzh-in{aspect-ratio:1920/760}
+@media(min-width:1600px){.dz-g{gap:34px 22px!important}.dz-cg{gap:18px}body.dz .pc-n{font-size:15.5px!important}body.dz .pc-p b{font-size:16.5px!important}}
+/* cart button sits on the photo, never over the price */
+body.dz .pc{container-type:inline-size}
+body.dz .pc-add{top:calc(100cqw - 50px)!important;bottom:auto!important;right:10px!important}
+body.dz .pc-b,body.dz .pc-f,body.dz .pc-pw{position:static!important}
+
+/* ===== v1.0.2 premium cards, arrows, reviews, type ===== */
+body.dz{font-family:'Outfit','Hind Siliguri',sans-serif;-webkit-font-smoothing:antialiased}
+.dz-t{font-weight:500!important;letter-spacing:0!important}
+body.dz .pc-n{font-weight:400!important;font-size:15px!important;color:#1d1d22!important}
+body.dz .pc-p b{font-weight:500!important}
+body.dz .pc-img{border-radius:8px!important}
+body.dz .pc-bdg{top:14px;left:14px}
+body.dz .pc-bdg .bd{font-size:12.5px!important;font-weight:600!important;padding:6px 11px!important;border-radius:999px!important}
+body.dz .pc-wl{top:12px!important;right:12px!important;width:40px!important;height:40px!important;box-shadow:0 4px 14px rgba(0,0,0,.12)!important}
+body.dz .pc-add{display:none!important}
+/* hover panel: sizes + full-width add-to-cart bar on the photo bottom */
+.pc-hov{position:absolute;left:0;right:0;top:calc(100cqw - 82px);height:82px;z-index:3;display:flex;flex-direction:column;justify-content:flex-end;border-radius:0 0 8px 8px;overflow:hidden;opacity:0;transform:translateY(10px);transition:opacity .28s ease,transform .28s ease;pointer-events:none}
+.pc-sz{display:flex;justify-content:center;gap:2px;padding:6px 8px;background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,0))}
+.pc-sz button{background:none;border:0;color:#fff;font:600 13px/1 'Outfit',sans-serif;padding:6px 7px;border-radius:4px;cursor:pointer;transition:.15s}
+.pc-sz button:hover{background:#fff;color:var(--nv)}
+.pc-sz button:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed;background:none;color:#fff}
+.pc-atc{display:flex;align-items:center;justify-content:center;gap:9px;height:44px;width:100%;border:0;background:var(--nv3);color:#fff;font:600 13px/1 'Outfit',sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .2s}
+.pc-atc:hover{background:var(--rd)}
+.pc-atc svg{width:17px;height:17px}
+@media(hover:hover){body.dz .pc:hover .pc-hov,body.dz .pc:focus-within .pc-hov{opacity:1;transform:none;pointer-events:auto}}
+@media(hover:none){.pc-hov{display:none}}
+/* slider arrows on the sides */
+.dz-rw{position:relative;container-type:inline-size}
+.dz-ar{position:absolute;top:calc(4px + (100cqw - 54px) / 8);z-index:5;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.16);cursor:pointer;transition:.2s;transform:translateY(-50%)}
+.dz-ar:hover{background:var(--nv);color:#fff}
+.dz-ar-l{left:clamp(4px,1vw,14px)}.dz-ar-r{right:clamp(4px,1vw,14px)}
+@media(max-width:1000px){.dz-ar{display:none}}
+.dz-nav{justify-content:center}
+/* reviews like reference */
+.dz-rg{gap:30px}
+.dz-rc{border:1px solid #e9e9ee!important;border-radius:2px!important;padding:40px 34px 26px!important;gap:0!important}
+.dz-st{color:#f26b4d!important;letter-spacing:5px!important;font-size:17px!important;margin-bottom:18px}
+.dz-rc h3{font:600 18px/1.3 'Outfit',sans-serif;margin:0 0 12px;color:var(--ink)}
+.dz-rc blockquote{font-size:16.5px!important;line-height:1.75!important;color:#2a2a30!important;margin:0 0 26px!important}
+.dz-rc figcaption b{font-weight:600;font-size:14.5px!important;margin-bottom:4px}
+.dz-rc figcaption small{font-size:13.5px!important;color:#3d3d45!important}
+.dz-rp{margin-top:auto!important;padding-top:22px!important;border-top:1px solid #e9e9ee;position:relative;gap:18px!important;align-items:center}
+.dz-rc figcaption{margin-bottom:34px}
+.dz-rp img{width:64px!important;height:80px!important;border-radius:4px!important}
+.dz-rp span{font-size:14.5px!important;line-height:1.55!important;flex:1;padding-right:52px}
+.dz-rp em{font-weight:500!important;margin-top:6px!important}
+.dz-go{position:absolute;right:0;top:calc(50% + 11px);transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid #2a2a30;display:grid;place-items:center;color:var(--ink);opacity:0;transition:.25s}
+.dz-go svg{transform:rotate(-45deg)}
+.dz-rc:hover .dz-go{opacity:1}
+@media(hover:none){.dz-go{opacity:1}}
+@media(max-width:900px){.dz-rg{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px;scrollbar-width:none}.dz-rg::-webkit-scrollbar{display:none}.dz-rc{flex:0 0 86%;scroll-snap-align:start;padding:28px 22px 20px!important}.dz-rc blockquote{font-size:15px!important}}
+body.dz .pc-bdg .bd-off{display:inline-block!important;background:var(--rd)!important;color:#fff!important}
+body.dz .pc-bdg .bd-off~.bd{display:none!important}

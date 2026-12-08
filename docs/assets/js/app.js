@@ -262,6 +262,8 @@
     if (q) { const x = cart[+q.dataset.i]; if (x) { x.qty = Math.max(1, Math.min(20, x.qty + +q.dataset.ciQ)); save(); renderCart(); } return; }
     const rm = e.target.closest('[data-ci-x]');
     if (rm) { cart.splice(+rm.dataset.ciX, 1); save(); renderCart(); return; }
+    const qz = e.target.closest('[data-qz]');
+    if (qz) { const hv = qz.closest('[data-card]'); if (hv) { const p = JSON.parse(hv.dataset.card); addItem(p, qz.dataset.qz, 1); toast('Added to cart · Size ' + qz.dataset.qz); renderCart(); } return; }
     const add = e.target.closest('[data-add]');
     if (add) {
       const p = JSON.parse(add.dataset.add);
