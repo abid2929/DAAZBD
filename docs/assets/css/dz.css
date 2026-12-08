@@ -306,3 +306,45 @@ body.dz .dzh .hs-s::after{transform:none!important;animation:none!important;z-in
 body.dz .dzh-tx,body.dz .dzh-btn{z-index:2}
 @media(min-width:761px){body.dz .dzh .hs-dots{left:auto!important;right:28px!important;bottom:26px!important}}
 @media(min-width:761px){body.dz .dzh .hs-s::after{background:linear-gradient(90deg,rgba(9,8,40,.7) 0%,rgba(9,8,40,.38) 30%,rgba(9,8,40,0) 52%)!important}}
+
+/* ===== v1.0.4 banners: slimmer, text on every screen, offer sticker ===== */
+body.dz .dzh-in{aspect-ratio:1920/620!important;border-radius:10px}
+body.dz .dzh .hs-s img{object-position:70% 50%}
+body.dz .dzh .hs-s::after{background:linear-gradient(90deg,rgba(10,9,44,.9) 0%,rgba(10,9,44,.72) 26%,rgba(10,9,44,.25) 46%,rgba(10,9,44,0) 60%)!important}
+body.dz .dzh-tx{display:flex!important;left:5.5%;top:50%;transform:translateY(-50%);max-width:min(560px,44%);gap:14px;z-index:2}
+body.dz .dzh-k{align-self:flex-start;font-size:11.5px;letter-spacing:.2em;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;backdrop-filter:none}
+body.dz .dzh-h{font:600 clamp(34px,3.6vw,62px)/1.04 'Outfit',sans-serif;letter-spacing:-.015em;color:#fff}
+body.dz .dzh-h em{font-style:normal;color:#ff6a5f}
+body.dz .dzh-p{font-size:clamp(14px,1.05vw,17px);color:rgba(255,255,255,.88);max-width:440px}
+.dzh-perk{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dzh-perk b,.dzh-perk i{font:600 12.5px/1 'Outfit',sans-serif;font-style:normal;padding:8px 12px;border-radius:6px;letter-spacing:.02em}
+.dzh-perk b{background:var(--rd);color:#fff;text-transform:uppercase;letter-spacing:.06em}
+.dzh-perk i{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.22)}
+body.dz .dzh-cta{margin-top:6px;display:flex}
+body.dz .dzh-btn{position:static!important;transform:none!important;display:inline-flex;align-items:center;gap:10px;background:#fff!important;color:var(--nv3)!important;font:600 14px/1 'Outfit',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:15px 26px!important;border-radius:6px!important;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+body.dz .dzh .hs-s:hover .dzh-btn{background:var(--rd)!important;color:#fff!important;transform:none!important}
+.dzh-stk{position:absolute;z-index:2;right:6%;top:12%;width:118px;height:118px;border-radius:50%;background:var(--rd);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:0 14px 34px rgba(226,54,47,.38);transform:rotate(-10deg);border:3px solid rgba(255,255,255,.9)}
+.dzh-stk b{font:700 38px/1 'Outfit',sans-serif;margin:3px 0}
+.dzh-stk small{font:600 12px/1 'Outfit',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+/* entrance animation of the active slide's text */
+.dzh .hs-s .dzh-tx>*{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.dzh .hs-s.on .dzh-tx>*{opacity:1;transform:none}
+.dzh .hs-s.on .dzh-tx>*:nth-child(2){transition-delay:.12s}.dzh .hs-s.on .dzh-tx>*:nth-child(3){transition-delay:.22s}.dzh .hs-s.on .dzh-tx>*:nth-child(4){transition-delay:.32s}.dzh .hs-s.on .dzh-tx>*:nth-child(5){transition-delay:.42s}
+.dzh .dzh-stk{opacity:0;transform:rotate(-10deg) scale(.6);transition:.5s cubic-bezier(.3,1.5,.5,1) .5s}
+.dzh .hs-s.on .dzh-stk{opacity:1;transform:rotate(-10deg) scale(1)}
+@media(max-width:1300px) and (min-width:761px){body.dz .dzh-p{display:none}.dzh-stk{width:96px;height:96px}.dzh-stk b{font-size:30px}}
+@media(max-width:760px){
+ body.dz .dzh-in{aspect-ratio:393/250!important;border-radius:10px}
+ body.dz .dzh .hs-s img{object-position:68% 50%}
+ body.dz .dzh .hs-s::after{background:linear-gradient(90deg,rgba(10,9,44,.88) 0%,rgba(10,9,44,.6) 45%,rgba(10,9,44,.05) 78%)!important}
+ body.dz .dzh-tx{display:flex!important;left:16px;right:auto;top:50%;bottom:auto;transform:translateY(-50%);max-width:64%;gap:8px}
+ body.dz .dzh-k{font-size:9.5px;padding:5px 9px;letter-spacing:.16em}
+ body.dz .dzh-h{font-size:24px;line-height:1.08}
+ body.dz .dzh-p,.dzh-pd{display:none!important}
+ .dzh-perk b,.dzh-perk i{font-size:10.5px;padding:6px 8px}
+ body.dz .dzh-cta{margin-top:2px}
+ body.dz .dzh-btn{left:auto!important;bottom:auto!important;font-size:11.5px!important;padding:10px 15px!important}
+ .dzh-stk{width:66px;height:66px;right:12px;top:12px;border-width:2px}.dzh-stk b{font-size:20px;margin:1px 0}.dzh-stk small{font-size:8px}
+ body.dz .dzh .hs-dots{display:flex!important;right:14px!important;bottom:12px!important}
+ body.dz .dzh .hs-dots button{width:16px}
+}
