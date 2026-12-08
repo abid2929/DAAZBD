@@ -271,3 +271,38 @@ body.dz .pc-add{display:none!important}
 @media(max-width:900px){.dz-rg{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px;scrollbar-width:none}.dz-rg::-webkit-scrollbar{display:none}.dz-rc{flex:0 0 86%;scroll-snap-align:start;padding:28px 22px 20px!important}.dz-rc blockquote{font-size:15px!important}}
 body.dz .pc-bdg .bd-off{display:inline-block!important;background:var(--rd)!important;color:#fff!important}
 body.dz .pc-bdg .bd-off~.bd{display:none!important}
+
+/* ===== v1.0.3 phone layout like reference + welcome bar ===== */
+.dz-ann{background:var(--nv3);color:#fff;font-size:13px;font-weight:500}
+.dz-ann-in{display:flex;align-items:center;justify-content:center;gap:14px;height:38px;position:relative}
+.dz-ann-t{position:relative;height:20px;flex:0 1 520px;overflow:hidden;text-align:center}
+.dz-ann-t span{position:absolute;inset:0;line-height:20px;opacity:0;transform:translateY(8px);transition:.4s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.dz-ann-t span.on{opacity:1;transform:none}
+.dz-ann-b,.dz-ann-x{background:none;border:0;color:#fff;display:grid;place-items:center;width:26px;height:26px;cursor:pointer;opacity:.85;padding:0}
+.dz-ann-b:hover,.dz-ann-x:hover{opacity:1}
+.dz-ann-x{position:absolute;right:0}
+body.dz .dz-nav .only-m{display:none!important}
+@media(max-width:760px){
+ .dz-ann{font-size:12px}.dz-ann-in{height:34px;gap:6px;padding:0 30px 0 4px!important}.dz-ann-x{right:6px}
+ /* header: menu left, logo centred, search+cart right */
+ body.dz .hdr-in{position:relative}
+ body.dz .hdr-l .logo,body.dz .hdr-l a:not(.ib){position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+ /* hero like reference: photo + centred Shop now */
+ body.dz .dzh-in{aspect-ratio:393/300!important;border-radius:10px}
+ body.dz .dzh-tx{display:none!important}
+ body.dz .dzh .hs-s::after{background:linear-gradient(0deg,rgba(9,8,40,.35) 0%,rgba(9,8,40,0) 40%)!important}
+ body.dz .dzh-btn{left:50%!important;transform:translateX(-50%)!important;bottom:18px!important;padding:10px 22px!important}
+ body.dz .dzh .hs-dots{display:none!important}
+ /* best sellers: 2 full cards + arrows beside View all */
+ body.dz .dz-rail .rail-in{grid-auto-columns:calc((100% - 10px)/2)!important}
+ body.dz .dz-nav .only-m{display:grid!important;place-items:center;width:30px;height:30px;border:0;background:none}
+ body.dz .dz-nav{gap:10px;margin-bottom:16px}
+ /* reviews: one card at a time */
+ .dz-rc{flex:0 0 100%!important}
+ /* reference has no feature boxes on phone */
+ .dz-why{display:none}
+}
+body.dz .dzh .hs-s::after{transform:none!important;animation:none!important;z-index:1!important;transition:none!important}
+body.dz .dzh-tx,body.dz .dzh-btn{z-index:2}
+@media(min-width:761px){body.dz .dzh .hs-dots{left:auto!important;right:28px!important;bottom:26px!important}}
+@media(min-width:761px){body.dz .dzh .hs-s::after{background:linear-gradient(90deg,rgba(9,8,40,.7) 0%,rgba(9,8,40,.38) 30%,rgba(9,8,40,0) 52%)!important}}

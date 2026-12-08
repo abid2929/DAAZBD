@@ -509,6 +509,14 @@
     h.slice(0, 8).forEach(function (x) { x.classList.remove('dz-hid'); x.classList.add('dz-in'); });
     if (h.length <= 8) b.parentNode.remove();
   });
+  (function () { var a = document.querySelector('[data-ann]'); if (!a) return;
+    try { if (sessionStorage.getItem('dz_ann') === '0') { a.remove(); return; } } catch (e) {}
+    var t = [].slice.call(a.querySelectorAll('.dz-ann-t span')), i = 0, tm;
+    function show(n) { t[i].classList.remove('on'); i = (n + t.length) % t.length; t[i].classList.add('on'); }
+    function loop() { clearInterval(tm); tm = setInterval(function () { show(i + 1); }, 4000); }
+    a.addEventListener('click', function (e) { var g = e.target.closest('[data-ann-go]'); if (g) { show(i + +g.dataset.annGo); loop(); }
+      if (e.target.closest('[data-ann-x]')) { a.remove(); try { sessionStorage.setItem('dz_ann', '0'); } catch (x) {} } });
+    loop(); })();
   [].forEach.call(document.querySelectorAll('[data-rail-go]'), function (x) {
     x.addEventListener('click', function () {
       var r = x.closest('section').querySelector('.rail-in'); if (!r) return;
