@@ -669,3 +669,31 @@ button .bn,.btn .bn,a.btn.bn,button.bn{font-weight:600!important;line-height:1.2
 .dz-why{padding-bottom:0!important}
 .dz-why + .dz-cat{padding-top:46px!important}
 @media(max-width:760px){.dz-why + .dz-cat{padding-top:30px!important}}
+
+/* v1.0.13 PC: every section sits inside the same side edges as the header (owner drew 2 lines) + shorter banner */
+@media(min-width:1001px){
+ body.dz{--gut:clamp(24px,2.6vw,48px);--box:calc(min(var(--wrap),100vw) - 2*var(--gut))}
+ body.dz .dzh{padding-top:18px}
+ body.dz .dzh>.wrap{max-width:none!important;width:var(--box)!important;padding:0!important;margin:0 auto!important}
+ body.dz .dzh-in{aspect-ratio:auto!important;height:clamp(340px,29vw,470px)!important;border-radius:16px 16px 0 0!important;overflow:hidden}
+ body.dz .dz-tk-dk{width:var(--box);margin:0 auto;border-radius:0 0 16px 16px}
+ body.dz .dz-lanes .rail{width:var(--box);margin-left:auto;margin-right:auto;overflow:hidden}
+ body.dz .dz-band{width:var(--box);margin-left:auto;margin-right:auto;border:1px solid var(--line)!important;border-radius:16px}
+ body.dz .dz-band>.wrap{padding-left:40px!important;padding-right:40px!important}
+}
+@media(min-width:1001px){
+ body.dz .dzh{padding-top:0;margin-top:18px}
+ body.dz .dzh-in{height:clamp(290px,23vw,390px)!important}
+ body.dz .dzh-tx{left:5.5%!important;max-width:46%!important;gap:12px!important}
+ body.dz .dzh-h{font-size:clamp(28px,2.7vw,50px)!important}
+ body.dz .dzh-p{font-size:15px!important}
+ body.dz .dzh-off{font-size:14px!important;padding:8px 13px!important}
+ body.dz .dzh-btn{padding:11px 22px!important;font-size:13px!important}
+ body.dz .dzh-wm{font-size:clamp(90px,9vw,170px)!important}
+ body.dz .dzh .dzh-stk{transform:scale(.78);transform-origin:top right;top:8%!important}
+}
+@media(min-width:1001px){
+ body.dz .dz-band{margin-bottom:60px}
+ body.dz .dz-band>.wrap.dz-band-in{padding:34px 44px!important}
+}
+@media(min-width:1001px){body.dz .dzf-pay,body.dz .dzf-bot{max-width:none!important;width:var(--box)!important;padding-left:0!important;padding-right:0!important}}
