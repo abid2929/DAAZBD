@@ -641,3 +641,9 @@ body.dz .dzh .hs-dots button{width:8px!important;height:8px!important;border-rad
 body.dz .dzh .hs-dots button.on{width:22px!important;border-radius:6px!important;background:#fff!important}
 body.dz .dzh .hs-dots i{display:none!important}
 @media(max-width:760px){body.dz .dzh .hs-dots{bottom:10px!important;left:77%!important}body.dz .dzh .hs-dots button{width:6px!important;height:6px!important}body.dz .dzh .hs-dots button.on{width:16px!important}}
+/* v1.0.10 top line: calmer (owner: crowded) */
+.dz-tk-top{height:32px!important;font-size:12.5px!important;font-weight:500!important;letter-spacing:.03em!important;background:var(--nv)!important}
+.dz-tk-top span{padding:0 34px!important;opacity:.95}
+.dz-tk-top i{width:4px!important;height:4px!important;transform:rotate(45deg);border-radius:0!important;opacity:.55!important}
+.dz-tk-top .tk8-in{animation-duration:70s!important}
+@media(max-width:1000px){.dz-tk-top{height:28px!important;font-size:11.5px!important}.dz-tk-top span{padding:0 22px!important}.dz-tk-top .tk8-in{animation-duration:50s!important}}
