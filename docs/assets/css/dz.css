@@ -634,3 +634,10 @@ body.dz .dz-wg>a small{color:var(--nv)!important;font-weight:600}
  body.dz .dz-wg small{font-size:10.5px!important;letter-spacing:-.01em}
 }
 @media(max-width:360px){body.dz .dz-wg small{font-size:9.8px!important}.dz-wi{width:30px;height:30px}}
+/* v1.0.9 owner: line under banner looked bad -> no maroon rule, small round dots */
+.dz-tk-dk{border-top:0!important}
+body.dz .dzh .hs-dots{gap:8px!important;bottom:16px!important;right:auto!important;left:50%!important;transform:translateX(-50%)!important}
+body.dz .dzh .hs-dots button{width:8px!important;height:8px!important;border-radius:50%!important;background:rgba(255,255,255,.55)!important;box-shadow:0 1px 4px rgba(0,0,0,.35);transition:width .3s}
+body.dz .dzh .hs-dots button.on{width:22px!important;border-radius:6px!important;background:#fff!important}
+body.dz .dzh .hs-dots i{display:none!important}
+@media(max-width:760px){body.dz .dzh .hs-dots{bottom:10px!important;left:77%!important}body.dz .dzh .hs-dots button{width:6px!important;height:6px!important}body.dz .dzh .hs-dots button.on{width:16px!important}}
