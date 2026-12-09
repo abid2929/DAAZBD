@@ -613,3 +613,24 @@ body.dz .dzh .hs-dots button{background:rgba(255,255,255,.55)!important}body.dz 
  .dzh-bl,.dzh-wm{display:none}
  body.dz .dzh .dzh-stk{right:8px!important;top:8px!important}
 }
+/* v1.0.8 service strip: clean cards, one line each (owner: phone looked cramped) */
+body.dz .dz-why{padding:26px 0!important;border-bottom:0!important;background:#fff}
+body.dz .dz-wg{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+body.dz .dz-wg>div,body.dz .dz-wg>a{display:flex!important;align-items:center;gap:14px;background:#fbf6f4!important;border:1px solid #f0e6e8!important;border-radius:12px!important;padding:16px 18px!important;color:inherit;min-width:0;border-right:1px solid #f0e6e8}
+body.dz .dz-wg>div:nth-child(n),body.dz .dz-wg>a{border-bottom:1px solid #f0e6e8!important}
+.dz-wi{flex:none;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--nv);box-shadow:0 4px 14px rgba(106,15,34,.1)}
+body.dz .dz-wg .dz-wi svg{width:22px!important;height:22px!important;grid-row:auto!important;color:var(--nv)!important}
+.dz-wt{display:flex;flex-direction:column;gap:3px;min-width:0}
+body.dz .dz-wg b{font-size:14.5px!important;font-weight:700!important;text-transform:none!important;letter-spacing:0!important;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.dz .dz-wg small{font-size:12.5px!important;color:#6c6c78!important;white-space:nowrap;display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important}
+body.dz .dz-wg>a small{color:var(--nv)!important;font-weight:600}
+@media(max-width:1000px){body.dz .dz-wg{grid-template-columns:1fr 1fr!important;gap:10px!important}}
+@media(max-width:760px){
+ body.dz .dz-why{padding:16px 0 4px!important}
+ body.dz .dz-wg>div,body.dz .dz-wg>a{padding:11px 10px!important;gap:9px;border-radius:10px!important}
+ .dz-wi{width:34px;height:34px}
+ body.dz .dz-wg .dz-wi svg{width:17px!important;height:17px!important}
+ body.dz .dz-wg b{font-size:12.5px!important}
+ body.dz .dz-wg small{font-size:10.5px!important;letter-spacing:-.01em}
+}
+@media(max-width:360px){body.dz .dz-wg small{font-size:9.8px!important}.dz-wi{width:30px;height:30px}}
