@@ -531,3 +531,15 @@
     document.addEventListener('click', function () { dd.classList.remove('open'); });
   }
 })();
+
+/* v1.0.7: on PC, links to other pages open in a new tab (owner) */
+(function () {
+  if (!window.matchMedia || !matchMedia('(min-width:1001px) and (hover:hover)').matches) return;
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var a = e.target.closest('a[href]'); if (!a || a.target || a.hasAttribute('download')) return;
+    var h = a.getAttribute('href'); if (!h || h.charAt(0) === '#' || /^(tel|mailto|javascript|whatsapp):/i.test(h)) return;
+    if (a.closest('.cartd,.sheet,.drawer,.adm,form') || /\/checkout|\/cart/.test(h)) return;
+    e.preventDefault(); window.open(a.href, '_blank', 'noopener');
+  }, true);
+})();

@@ -7,7 +7,7 @@ Online shop for **DaazBD**, a men's shoe shop at Fortune Shopping Mall, Mouchak,
 ![DaazBD home page](docs/cover.jpg)
 
 ## Features
-- Storefront: hero slider, shop by category, featured products with load more, best sellers slider, customer reviews, navy footer, phone bottom bar
+- Storefront (v1.0.7): clean white design in the DAAZ maroon, Bata/Apex-style header with big search and category menu bar, scrolling info lines, banner slider with offer chips, shop by category, featured products with load more, two moving product lines, promo banners, best sellers slider, customer reviews, visit-our-shop strip, phone bottom bar
 - Checkout with three delivery zones (Dhaka City ৳70, Dhaka Division ৳100, Outside Dhaka ৳130), Cash on Delivery, bKash and Nagad with transaction ID, coupons
 - Size-wise stock, wishlist, order tracking, size guide, WhatsApp order
 - Bangla admin panel: dashboard, products with multi-photo upload and photo editor, categories, catalog collections, inventory, orders, Steadfast and Pathao courier hub, customers, reviews, hero banners, homepage CMS, reports, admin roles, Meta Pixel + Conversions API with test event, Facebook domain verification, Google SEO, backup
