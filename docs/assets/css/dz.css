@@ -647,3 +647,11 @@ body.dz .dzh .hs-dots i{display:none!important}
 .dz-tk-top i{width:4px!important;height:4px!important;transform:rotate(45deg);border-radius:0!important;opacity:.55!important}
 .dz-tk-top .tk8-in{animation-duration:70s!important}
 @media(max-width:1000px){.dz-tk-top{height:28px!important;font-size:11.5px!important}.dz-tk-top span{padding:0 22px!important}.dz-tk-top .tk8-in{animation-duration:50s!important}}
+
+/* v1.0.11 Bangla: clean readable text (no letter-spacing / uppercase on Bangla, Hind Siliguri, more line height) */
+html[lang=bn] body.dz{font-family:'Outfit','Hind Siliguri',sans-serif}
+.bn,.bn *{font-family:'Hind Siliguri','Outfit',sans-serif!important;letter-spacing:0!important;text-transform:none!important;font-feature-settings:normal}
+.bn{line-height:1.55}
+h1 .bn,h2 .bn,h3 .bn,.dz-t .bn,.dzh-btn.bn,.dzh-btn .bn{font-weight:700!important;line-height:1.3}
+button .bn,.btn .bn,a.btn.bn,button.bn{font-weight:600!important;line-height:1.2}
+.dz-tk .bn,.dz-tk.bn span{font-weight:500!important}
