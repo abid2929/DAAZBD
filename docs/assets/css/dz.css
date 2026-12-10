@@ -706,3 +706,30 @@ body.dz{font-family:'BnDigits','Outfit',system-ui,sans-serif!important;text-rend
 body.dz input,body.dz textarea,body.dz select,body.dz button{font-family:'BnDigits','Outfit',sans-serif}
 h1 .bn,h2 .bn,h3 .bn,h1.bn,h2.bn,h3.bn,.dz-t .bn{font-weight:700!important;letter-spacing:0!important}
 .dz-sub.bn,.dz-sub .bn{font-weight:400!important;color:#5f5a5b}
+
+/* v1.0.15 lighter look (owner: "color khubi beshi dark, ektu light") */
+:root{--ink:#2a2a33;--mut:#7a7a86;--dk:#2a2a33}
+body.dz{color:#3a3a44}
+body.dz h1,body.dz h2,body.dz h3,body.dz .dz-t{color:#24242c}
+body.dz .dz-t{font-weight:700!important}
+body.dz .dzh-h{color:#26262e!important;font-weight:800!important}
+body.dz .dzh-btn{background:var(--nv)!important;box-shadow:0 10px 22px -12px rgba(106,15,34,.55)!important}
+body.dz .dzh .hs-s:hover .dzh-btn{background:#861a31!important}
+/* contact strip: light instead of black */
+body.dz .dz-tk-dk{background:#fbf6f4!important;color:#3a3a44!important;border-top:1px solid #f0e6e8!important;border-bottom:1px solid #f0e6e8!important}
+body.dz .dz-tk-dk .ctk small{color:#8a7f82!important}
+body.dz .dz-tk-dk .ctk b{color:#2f2f38!important;font-weight:600!important}
+body.dz .dz-tk-dk i{background:#e6d6d9!important}
+/* service cards + Bangla weights softer */
+body.dz .dz-wg b{font-weight:600!important;color:#2a2a33!important}
+body.dz .dz-wg small{color:#80808c!important}
+
+h1 .bn,h2 .bn,h3 .bn,h1.bn,h2.bn,h3.bn,.dz-t .bn{font-weight:600!important}
+body.dz .pi-h,body.dz .pi-h .bn{font-weight:600!important;color:#2f2f38}
+body.dz .pc-n,body.dz .pc-n a{color:#30303a!important;font-weight:500!important}
+/* product: care guide + share row (Apex/Bata style) */
+.pi-sh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 18px;font-size:13px;color:#7a7a86}
+.pi-sh a,.pi-sh button{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:#fff;color:#3a3a44;cursor:pointer;padding:0}
+.pi-sh a:hover,.pi-sh button:hover{border-color:var(--nv);color:var(--nv)}
+.pi-sh svg{width:16px;height:16px}
+.pi-note{font-size:12.5px;color:#8a8a95;margin-top:10px;line-height:1.6}
