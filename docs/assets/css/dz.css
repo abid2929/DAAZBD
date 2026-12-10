@@ -1,3 +1,4 @@
+@font-face{font-family:'BnDigits';font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/noto-sans-bengali.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
 /* ===== DaazBD theme layer (v1.0.5: maroon + black from the DAAZ logo, NS-style layout). Loaded last: wins over older layers ===== */
 :root{--nv:#6a0f22;--nv2:#861a31;--nv3:#141414;--rd:#c41230;--ink:#16161d;--mut:#6c6c78;--line:#e9e9ef;--soft:#f4f4f7;--paper:#fff;--lg:#6a0f22;--lg2:#861a31;--g:#6a0f22;--g2:#861a31;--acc:#6a0f22;--acc2:#861a31;--mint:#f8eef0;--ftg:#6a0f22;--dk:#141414;--wrap:1320px;--r:8px;--d:'Outfit',system-ui,sans-serif}
 body.dz{background:#fff;color:var(--ink);font-family:'Outfit',system-ui,sans-serif}
@@ -224,7 +225,7 @@ body.dz .pc-add{top:calc(100cqw - 50px)!important;bottom:auto!important;right:10
 body.dz .pc-b,body.dz .pc-f,body.dz .pc-pw{position:static!important}
 
 /* ===== v1.0.2 premium cards, arrows, reviews, type ===== */
-body.dz{font-family:'Outfit','Hind Siliguri',sans-serif;-webkit-font-smoothing:antialiased}
+body.dz{font-family:'Outfit','BnDigits','Hind Siliguri',sans-serif;-webkit-font-smoothing:antialiased}
 .dz-t{font-weight:500!important;letter-spacing:0!important}
 body.dz .pc-n{font-weight:400!important;font-size:15px!important;color:#1d1d22!important}
 body.dz .pc-p b{font-weight:500!important}
@@ -649,8 +650,8 @@ body.dz .dzh .hs-dots i{display:none!important}
 @media(max-width:1000px){.dz-tk-top{height:28px!important;font-size:11.5px!important}.dz-tk-top span{padding:0 22px!important}.dz-tk-top .tk8-in{animation-duration:50s!important}}
 
 /* v1.0.11 Bangla: clean readable text (no letter-spacing / uppercase on Bangla, Hind Siliguri, more line height) */
-html[lang=bn] body.dz{font-family:'Outfit','Hind Siliguri',sans-serif}
-.bn,.bn *{font-family:'Hind Siliguri','Outfit',sans-serif!important;letter-spacing:0!important;text-transform:none!important;font-feature-settings:normal}
+html[lang=bn] body.dz{font-family:'Outfit','BnDigits','Hind Siliguri',sans-serif}
+.bn,.bn *{font-family:'BnDigits','Hind Siliguri','Outfit',sans-serif!important;letter-spacing:0!important;text-transform:none!important;font-feature-settings:normal}
 .bn{line-height:1.55}
 h1 .bn,h2 .bn,h3 .bn,.dz-t .bn,.dzh-btn.bn,.dzh-btn .bn{font-weight:700!important;line-height:1.3}
 button .bn,.btn .bn,a.btn.bn,button.bn{font-weight:600!important;line-height:1.2}
@@ -662,8 +663,8 @@ button .bn,.btn .bn,a.btn.bn,button.bn{font-weight:600!important;line-height:1.2
 .dz-tk-dk span.ctk{display:inline-flex;align-items:center;gap:9px;padding:0 4px!important}
 .dz-tk-dk .ctk em{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--nv);color:#fff;flex:none}
 .dz-tk-dk .ctk em svg{width:14px;height:14px}
-.dz-tk-dk .ctk small{font-size:12px;font-weight:500;color:rgba(255,255,255,.6);font-family:'Hind Siliguri',sans-serif}
-.dz-tk-dk .ctk b{font-weight:600;color:#fff;font-family:'Hind Siliguri','Outfit',sans-serif;white-space:nowrap}
+.dz-tk-dk .ctk small{font-size:12px;font-weight:500;color:rgba(255,255,255,.6);font-family:'BnDigits','Hind Siliguri',sans-serif}
+.dz-tk-dk .ctk b{font-weight:600;color:#fff;font-family:'BnDigits','Hind Siliguri','Outfit',sans-serif;white-space:nowrap}
 .dz-tk-dk i{width:1px!important;height:18px!important;border-radius:0!important;background:rgba(255,255,255,.18)!important;box-shadow:none!important;margin:0 26px}
 @media(max-width:1000px){.dz-tk-dk{height:40px!important;font-size:12px!important}.dz-tk-dk .ctk em{width:22px;height:22px}.dz-tk-dk .ctk em svg{width:12px;height:12px}.dz-tk-dk .ctk small{font-size:11px}.dz-tk-dk i{margin:0 16px}.dz-tk-dk .tk8-in{animation-duration:40s!important}}
 .dz-why{padding-bottom:0!important}
@@ -697,3 +698,11 @@ button .bn,.btn .bn,a.btn.bn,button.bn{font-weight:600!important;line-height:1.2
  body.dz .dz-band>.wrap.dz-band-in{padding:34px 44px!important}
 }
 @media(min-width:1001px){body.dz .dzf-pay,body.dz .dzf-bot{max-width:none!important;width:var(--box)!important;padding-left:0!important;padding-right:0!important}}
+
+/* v1.0.14 fonts like Obichol: Bangla = Noto Sans Bengali (BnDigits, clean conjuncts + bold weights), English = Jost */
+body.dz{font-family:'BnDigits','Outfit',system-ui,sans-serif!important;text-rendering:optimizeLegibility}
+.bn,.bn *{font-family:'BnDigits','Hind Siliguri','Outfit',sans-serif!important}
+.bn{line-height:1.6}
+body.dz input,body.dz textarea,body.dz select,body.dz button{font-family:'BnDigits','Outfit',sans-serif}
+h1 .bn,h2 .bn,h3 .bn,h1.bn,h2.bn,h3.bn,.dz-t .bn{font-weight:700!important;letter-spacing:0!important}
+.dz-sub.bn,.dz-sub .bn{font-weight:400!important;color:#5f5a5b}
